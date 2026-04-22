@@ -1,0 +1,11 @@
+streamlit
+requests
+transformers
+torch
+speechrecognition
+pyaudio
+pandas
+matplotlib
+chromadb
+sentence-transformers
+scikit-learn
